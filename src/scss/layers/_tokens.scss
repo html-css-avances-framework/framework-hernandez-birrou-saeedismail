@@ -1,8 +1,5 @@
-@use "sass:map";
 @use "../abstracts" as *;
 
-// Les tokens Sass deviennent des custom properties :
-// --color-primary, --space-m, --font-size-l, --radius-m…
 @layer tokens {
   :root {
     @each $name, $value in $colors {
@@ -13,14 +10,47 @@
       --space-#{$name}: #{$value};
     }
 
-    @each $name, $value in $font-sizes {
-      --font-size-#{$name}: #{$value};
+    @each $name, $value in $title-font-sizes {
+      --title-font-size-#{$name}: #{$value};
+    }
+
+    @each $name, $value in $body-font-sizes {
+      --body-font-size-#{$name}: #{$value};
     }
 
     @each $name, $value in $radius {
       --radius-#{$name}: #{$value};
     }
 
-    --font-family: #{$body-font-family};
+    --font-title: var(--title-font-family);
+    --font-body: var(--body-font-family);
+
+    // TOKEN SÉMANTIQUES
+
+    // Couleurs de texte
+    --color-text: var(--colors-black);
+    --color-text-muted: var(--colors-gray-2);
+
+    //Couleurs de fond
+    --background-color-primary: var(--colors-white);
+    --background-color-secondary: var(--colors-primary);
+ 
+    // Boutons
+    --bg-color-button-primary: var(--colors-primary-contrast);
+    --bg-color-button-secondary: var(--colors-secondary);
+    --bg-color-button-tertiary: var(--colors-secondary-contrast);
+
+    --text-color-button-primary: var(--colors-white);
+    --text-color-button-hover-orange: var(--colors-primary-contrast);
+    --text-color-button-hover-green: var(--colors-secondary);
+    --text-color-button-hover-gold: var(--colors-primary-contrast);
+
+    --border-color-button-hover-primary: var(--colors-primary-contrast);
+    --border-color-button-hover-green: var(--colors-secondary);
+    --border-color-button-hover-gold: var(--colors-primary-contrast);
+
+    // Radius
+    --radius-button: var(--radius-m);
+
   }
 }

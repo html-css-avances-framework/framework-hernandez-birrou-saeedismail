@@ -2,13 +2,25 @@
 // Reprenez ici les couleurs, typographies et espacements
 // relevés dans votre maquette Figma.
 $colors: (
-  "primary": oklch(41% 0.131 139.6),
+
+  // Couleurs principales
+  "primary": oklch(15.9% 0 0),
   "primary-contrast": oklch(78.2% 0.171 67.1deg),
-  "gray1": oklch(32.1% 0 0),
-  "gray3": oklch(60.7% 0 0),
-  "black": oklch(15.9% 0 0),
+  "secondary": oklch(38.9% 0.136 136.4),
+  "secondary-contrast": oklch(65.7% 0.137 83.2deg),
+
+  // Couleurs d'état
+  "blue": oklch(61.5% 0.193 255.8),
+  "green": oklch(64.5% 0.163 151.1),
+  "yellow": oklch(80.6% 0.156 88.2),
+  "red": oklch(63.7% 0.208 24.4),
+
+  // Neutres
+  "black": oklch(23.08% 0 0),
   "white": oklch(100% 0 0),
-  "gray2": oklch(42.8% 0 0),
+  "gray-1": oklch(32.1% 0 0),
+  "gray-2": oklch(42.8% 0 0),
+  "gray-3": oklch(60.7% 0 0),
 );
 
 $spaces: (
@@ -24,6 +36,7 @@ $spaces: (
   "5xl": 7.5rem
 );
 
+// Typographies : familles et tailles de police
 $title-font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
 $body-font-family: "Inter", Arial, sans-serif;
 
