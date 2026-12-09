@@ -46,14 +46,31 @@
     --bg-color-button-secondary: var(--color-secondary);
     --bg-color-button-tertiary: var(--color-secondary-contrast);
 
-    --text-color-button-primary: var(--color-white);
-    --text-color-button-hover-orange: var(--color-primary-contrast);
-    --text-color-button-hover-green: var(--color-secondary);
-    --text-color-button-hover-gold: var(--color-primary-contrast);
+    --bg-color-button-hover-primary: var(--color-orange-hover);
+    --bg-color-button-hover-secondary: var(--color-green-hover);
+    --bg-color-button-hover-tertiary: var(--color-white);
 
-    --border-color-button-hover-primary: var(--color-primary-contrast);
-    --border-color-button-hover-green: var(--color-secondary);
-    --border-color-button-hover-gold: var(--color-primary-contrast);
+    --bg-color-button-disabled-primary: var(--color-orange-disabled);
+    --bg-color-button-disabled-secondary: var(--color-green-disabled);
+    --bg-color-button-disabled-tertiary: var(--color-gold-disabled);
+
+    --text-color-button-primary: var(--color-white);
+
+    --text-color-button-orange: var(--color-primary-contrast);
+    --text-color-button-green: var(--color-secondary);
+    --text-color-button-gold: var(--color-secondary-contrast);
+
+    --border-color-button-primary: var(--color-primary-contrast);
+    --border-color-button-secondary: var(--color-secondary);
+    --border-color-button-tertiary: var(--color-secondary-contrast);
+
+    --text-color-button-hover-orange: var(--color-primary);
+    --text-color-button-hover-green: var(--color-white);
+    --text-color-button-hover-gold: var(--color-secondary-contrast);
+
+    --text-color-button-disabled-orange: var(--color-orange-text-disabled);
+    --text-color-button-disabled-green: var(--color-white);
+    --text-color-button-disabled-gold: var(--color-white);
 
     // Radius
     --radius-button: var(--radius-m);

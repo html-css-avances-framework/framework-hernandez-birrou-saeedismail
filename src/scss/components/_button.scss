@@ -1,28 +1,70 @@
 @use "../abstracts" as *;
 
+// Lien entre le nom du modificateur et le nom du token de texte
+$button-colors: (
+  "primary": "orange",
+  "secondary": "green",
+  "tertiary": "gold",
+);
+
 @layer components {
   .button {
+    @include button-color("primary", "orange");
+
     display: inline-flex;
     align-items: center;
-    gap: var(--space-xs);
-    padding: var(--space-s) var(--space-l);
-    border: 2px solid var(--color-primary);
-    border-radius: var(--radius-m);
-    background: var(--color-primary);
-    color: var(--color-primary-contrast);
+    justify-content: center;
+    gap: var(--space-2xs);
+    padding: var(--space-2xs) var(--space-s);
+    border: 1px solid var(--_border);
+    border-radius: var(--radius-button);
+    background: var(--_bg);
+    color: var(--_text);
+    font-family: var(--body-font-family);
+    font-size: var(--body-font-sizes-s);
     font-weight: 600;
     text-decoration: none;
     cursor: pointer;
+    transition:
+      background-color 0.2s ease,
+      border-color 0.2s ease,
+      color 0.2s ease;
 
     @include focus-ring;
 
-    &:hover {
-      background: color-mix(in oklch, var(--color-primary), black 15%);
+    @each $name, $tone in $button-colors {
+      &--#{$name} {
+        @include button-color($name, $tone);
+      }
     }
 
-    &--ghost {
+    &--outline {
       background: transparent;
-      color: var(--color-primary);
+      color: var(--_text-outline);
+    }
+
+    &--rounded {
+      border-radius: var(--extra-radius-button);
+    }
+
+    &:hover:not(:disabled, [aria-disabled="true"]) {
+      background: var(--_bg-hover);
+      border-color: var(--_bg-hover);
+      color: var(--_text-hover);
+    }
+
+    &:disabled,
+    &[aria-disabled="true"] {
+      background: var(--_bg-disabled);
+      border-color: var(--_bg-disabled);
+      color: var(--_text-disabled);
+      cursor: not-allowed;
+    }
+
+    &__icon {
+      inline-size: 1.25em;
+      block-size: 1.25em;
+      flex-shrink: 0;
     }
   }
 }

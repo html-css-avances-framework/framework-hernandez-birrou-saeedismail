@@ -5,3 +5,14 @@
     outline-offset: 3px;
   }
 }
+
+@mixin button-color($name, $tone) {
+  --_bg: var(--bg-color-button-#{$name});
+  --_border: var(--border-color-button-#{$name});
+  --_text: var(--text-color-button-primary);
+  --_text-outline: var(--text-color-button-#{$tone});
+  --_bg-hover: var(--bg-color-button-hover-#{$name});
+  --_text-hover: var(--text-color-button-hover-#{$tone});
+  --_bg-disabled: var(--bg-color-button-disabled-#{$name});
+  --_text-disabled: var(--text-color-button-disabled-#{$tone});
+}

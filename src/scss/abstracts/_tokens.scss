@@ -21,6 +21,17 @@ $colors: (
   "gray-1": oklch(32.1% 0 0),
   "gray-2": oklch(42.8% 0 0),
   "gray-3": oklch(60.7% 0 0),
+  "gray-4": oklch(79.8% 0 0),
+  "gray-5": oklch(90.7% 0 0),
+
+  "orange-hover": oklch(97.9% 0.008 84.6),
+  "green-hover": oklch(77.2% 0.043 137.5),
+
+  "orange-text-disabled": oklch(93.8% 0.009 84.6),
+
+  "orange-disabled": oklch(97.9% 0.008 84.6),
+  "green-disabled": oklch(92.4% 0.014 143.6),
+  "gold-disabled": oklch(93.8% 0.009 84.6),
 );
 
 $spaces: (

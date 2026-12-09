@@ -74,10 +74,252 @@
     <section class="">
     </section>
 
+    <section class="banner" id="banner" aria-labelledby="banner-title">
+      <img
+        class="banner__image"
+        src="assets/img/banner-food.jpg"
+        alt=""
+      />
+      <div class="container banner__inner">
+        <div class="banner__content stack">
+          <p class="eyebrow">Restaurant Active Process</p>
+          <h2 class="banner__title" id="banner-title">
+            <span class="accent">We</span> Document Every Food Bean Process
+            until it is saved
+          </h2>
+          <p class="banner__text">
+            Lorem ipsum dolor sit amet, consectetur adipiscing elit. Quisque
+            diam pellentesque bibendum non dui volutpat fringilla bibendum.
+            Urna, elit augue urna.
+          </p>
+          <div class="banner__actions">
+            <a
+              class="button button--tertiary button--outline button--rounded"
+              href="#blog"
+              >Read More</a
+            >
+            <a
+              class="button button--primary button--icon button--rounded"
+              href="#video"
+              aria-label="Play Video"
+            >
+              <img
+                class="button__icon"
+                src="assets/icons/play.svg"
+                alt=""
+              />
+            </a>
+            <span class="banner__video-label">Play Video</span>
+          </div>
+        </div>
+      </div>
+    </section>
 
+    <section class="blog" id="blog" aria-labelledby="blog-title">
+      <div class="container stack">
+        <header class="section-title">
+          <p class="section-title__eyebrow eyebrow">Blog Post</p>
+          <h2 class="section-title__title" id="blog-title">
+            <span class="accent">La</span>test News &amp; Blog
+          </h2>
+        </header>
+
+        <div class="grid blog__grid">
+          <article class="card" id="post-1">
+            <img
+              class="card__image"
+              src="assets/img/post-burger.jpg"
+              alt="Burger with fries"
+            />
+            <div class="card__body">
+              <time class="card__date" datetime="2022-02-10"
+                >10 February 2022</time
+              >
+              <h3 class="card__title">
+                Pellentesque Non Efficitur Mi Aliquam Convallis Mi Quis
+              </h3>
+              <footer class="card__footer">
+                <a class="card__link" href="#post-1">Learn More</a>
+                <ul class="card__actions">
+                  <li><img src="assets/icons/like.svg" alt="Like" /></li>
+                  <li><img src="assets/icons/comment.svg" alt="Comment" /></li>
+                  <li><img src="assets/icons/share.svg" alt="Share" /></li>
+                </ul>
+              </footer>
+            </div>
+          </article>
+
+          <article class="card" id="post-2">
+            <img
+              class="card__image"
+              src="assets/img/post-pizza.jpg"
+              alt="Pizza on a wooden board"
+            />
+            <div class="card__body">
+              <time class="card__date" datetime="2022-02-10"
+                >10 February 2022</time
+              >
+              <h3 class="card__title">
+                Morbi Sodales Tellus Elit, In Blandit Risus Suscipit A
+              </h3>
+              <footer class="card__footer">
+                <a class="card__link" href="#post-2">Learn More</a>
+                <ul class="card__actions">
+                  <li><img src="assets/icons/like.svg" alt="Like" /></li>
+                  <li><img src="assets/icons/comment.svg" alt="Comment" /></li>
+                  <li><img src="assets/icons/share.svg" alt="Share" /></li>
+                </ul>
+              </footer>
+            </div>
+          </article>
+
+          <article class="card" id="post-3">
+            <img
+              class="card__image"
+              src="assets/img/post-tacos.jpg"
+              alt="Tacos with vegetables"
+            />
+            <div class="card__body">
+              <time class="card__date" datetime="2022-02-10"
+                >10 February 2022</time
+              >
+              <h3 class="card__title">
+                Curabitur Rutrum Velit Ac Congue Malesuada
+              </h3>
+              <footer class="card__footer">
+                <a class="card__link" href="#post-3">Learn More</a>
+                <ul class="card__actions">
+                  <li><img src="assets/icons/like.svg" alt="Like" /></li>
+                  <li><img src="assets/icons/comment.svg" alt="Comment" /></li>
+                  <li><img src="assets/icons/share.svg" alt="Share" /></li>
+                </ul>
+              </footer>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+    <section
+      class="newsletter"
+      id="newsletter"
+      aria-labelledby="newsletter-title"
+    >
+      <div class="container newsletter__inner">
+        <div class="newsletter__text">
+          <h2 class="newsletter__title" id="newsletter-title">
+            <span class="accent">St</span>ill You Need Our Support ?
+          </h2>
+          <p class="newsletter__subtitle">
+            Don't wait make a smart &amp; logical quote here. Its pretty easy.
+          </p>
+        </div>
+
+        <form class="newsletter__form" id="newsletter-form" action="#" method="post">
+          <label class="visually-hidden" for="newsletter-email"
+            >Your email</label
+          >
+          <input
+            class="newsletter__input"
+            type="email"
+            id="newsletter-email"
+            name="email"
+            placeholder="Enter Your Email"
+            required
+          />
+          <button class="button button--tertiary" type="submit">
+            Subscribe Now
+          </button>
+        </form>
+      </div>
+    </section>
     </main>
-    <footer class="container">
-      <p>Maquette : « Titre » par Auteur, Figma Community, CC BY 4.0.</p>
+    <footer class="footer" id="footer">
+      <div class="container footer__grid">
+        <section class="footer__col" id="footer-about">
+          <h2 class="footer__title">About Us.</h2>
+          <p class="footer__text">
+            Corporate clients and leisure travelers has been relying on
+            Groundlink for dependable, safe, and professional chauffeured car
+            service in major cities across World.
+          </p>
+          <div class="opening-hours">
+            <span class="opening-hours__icon">
+              <img src="assets/icons/clock.svg" alt="" />
+            </span>
+            <div class="opening-hours__text">
+              <p class="opening-hours__title">Opening Hours</p>
+              <p>Mon - Sat(8.00 - 6.00)</p>
+              <p>Sunday - Closed</p>
+            </div>
+          </div>
+        </section>
+
+        <nav class="footer__col" id="footer-links" aria-labelledby="footer-links-title">
+          <h2 class="footer__title" id="footer-links-title">Useful Links</h2>
+          <ul class="link-list">
+            <li><a class="link-list__link" href="#">About</a></li>
+            <li><a class="link-list__link" href="#">News</a></li>
+            <li><a class="link-list__link" href="#">Partners</a></li>
+            <li><a class="link-list__link" href="#">Team</a></li>
+            <li><a class="link-list__link" href="#">Menu</a></li>
+            <li><a class="link-list__link" href="#">Contacts</a></li>
+          </ul>
+        </nav>
+
+        <nav class="footer__col" id="footer-help" aria-labelledby="footer-help-title">
+          <h2 class="footer__title" id="footer-help-title">Help?</h2>
+          <ul class="link-list">
+            <li><a class="link-list__link" href="#">FAQ</a></li>
+            <li><a class="link-list__link" href="#">Term &amp; conditions</a></li>
+            <li><a class="link-list__link" href="#">Reporting</a></li>
+            <li><a class="link-list__link" href="#">Documentation</a></li>
+            <li><a class="link-list__link" href="#">Support Policy</a></li>
+            <li><a class="link-list__link" href="#">Privacy</a></li>
+          </ul>
+        </nav>
+
+        <section class="footer__col" id="footer-recent" aria-labelledby="footer-recent-title">
+          <h2 class="footer__title" id="footer-recent-title">Recent Post</h2>
+          <ul class="post-list">
+            <li class="post-mini">
+              <img class="post-mini__image" src="assets/img/recent-1.jpg" alt="" />
+              <div class="post-mini__text">
+                <time class="post-mini__date" datetime="2022-02-20">20 Feb 2022</time>
+                <a class="post-mini__title" href="#">Keep Your Business</a>
+              </div>
+            </li>
+            <li class="post-mini">
+              <img class="post-mini__image" src="assets/img/recent-2.jpg" alt="" />
+              <div class="post-mini__text">
+                <time class="post-mini__date" datetime="2022-02-20">20 Feb 2022</time>
+                <a class="post-mini__title" href="#">Keep Your Business</a>
+              </div>
+            </li>
+            <li class="post-mini">
+              <img class="post-mini__image" src="assets/img/recent-3.jpg" alt="" />
+              <div class="post-mini__text">
+                <time class="post-mini__date" datetime="2022-02-20">20 Feb 2022</time>
+                <a class="post-mini__title" href="#">Keep Your Business</a>
+              </div>
+            </li>
+          </ul>
+        </section>
+      </div>
+
+      <div class="footer__bottom">
+        <div class="container footer__bottom-inner">
+          <p class="footer__copyright">
+            Copyright &copy; 2022 by Ayeman. All Rights Reserved.
+          </p>
+          <ul class="social social--square">
+            <li><a class="social__link" href="#" aria-label="Facebook"><img src="assets/icons/facebook.svg" alt="" /></a></li>
+            <li><a class="social__link" href="#" aria-label="Twitter"><img src="assets/icons/twitter.svg" alt="" /></a></li>
+            <li><a class="social__link" href="#" aria-label="Instagram"><img src="assets/icons/instagram.svg" alt="" /></a></li>
+            <li><a class="social__link" href="#" aria-label="YouTube"><img src="assets/icons/youtube.svg" alt="" /></a></li>
+            <li><a class="social__link" href="#" aria-label="Pinterest"><img src="assets/icons/pinterest.svg" alt="" /></a></li>
+          </ul>
+        </div>
+      </div>
     </footer>
   </body>
 </html>
