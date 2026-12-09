@@ -22,35 +22,69 @@
       --radius-#{$name}: #{$value};
     }
 
-    --font-title: var(--title-font-family);
-    --font-body: var(--body-font-family);
+    --font-title: #{$title-font-family};
+    --font-body: #{$body-font-family};
 
     // TOKEN SÉMANTIQUES
 
     // Couleurs de texte
-    --color-text: var(--colors-black);
-    --color-text-muted: var(--colors-gray-2);
+    --color-text: var(--color-black);
+    --color-text-muted: var(--color-gray-2);
 
     //Couleurs de fond
-    --background-color-primary: var(--colors-white);
-    --background-color-secondary: var(--colors-primary);
+    --background-color-primary: var(--color-white);
+    --background-color-secondary: var(--color-primary);
+
+    // Couleurs d'état
+    --color-success: var(--color-green);
+    --color-warning: var(--color-yellow);
+    --color-error: var(--color-red);
+    --color-info: var(--color-blue);
  
     // Boutons
-    --bg-color-button-primary: var(--colors-primary-contrast);
-    --bg-color-button-secondary: var(--colors-secondary);
-    --bg-color-button-tertiary: var(--colors-secondary-contrast);
+    --bg-color-button-primary: var(--color-primary-contrast);
+    --bg-color-button-secondary: var(--color-secondary);
+    --bg-color-button-tertiary: var(--color-secondary-contrast);
 
-    --text-color-button-primary: var(--colors-white);
-    --text-color-button-hover-orange: var(--colors-primary-contrast);
-    --text-color-button-hover-green: var(--colors-secondary);
-    --text-color-button-hover-gold: var(--colors-primary-contrast);
+    --text-color-button-primary: var(--color-white);
+    --text-color-button-hover-orange: var(--color-primary-contrast);
+    --text-color-button-hover-green: var(--color-secondary);
+    --text-color-button-hover-gold: var(--color-primary-contrast);
 
-    --border-color-button-hover-primary: var(--colors-primary-contrast);
-    --border-color-button-hover-green: var(--colors-secondary);
-    --border-color-button-hover-gold: var(--colors-primary-contrast);
+    --border-color-button-hover-primary: var(--color-primary-contrast);
+    --border-color-button-hover-green: var(--color-secondary);
+    --border-color-button-hover-gold: var(--color-primary-contrast);
 
     // Radius
     --radius-button: var(--radius-m);
+    --extra-radius-button: var(--radius-l);
+    --radius-img: var(--radius-m);
 
+    // Typographies
+    --body-font-family: #{$body-font-family};
+    --body-font-sizes-s: var(--body-font-size-s);
+    --body-font-sizes-m: var(--body-font-size-m);
+    --body-font-sizes-l: var(--body-font-size-l);
+    --body-font-sizes-xl: var(--body-font-size-xl);
+
+    --title-font-family: #{$title-font-family};
+    --title-font-sizes-2xs: var(--title-font-size-2xs);
+    --title-font-sizes-xs: var(--title-font-size-xs);
+    --title-font-sizes-s: var(--title-font-size-s);
+    --title-font-sizes-m: var(--title-font-size-m);
+    --title-font-sizes-l: var(--title-font-size-l);
+
+    // Espacements
+    --space-2xs: var(--space-2xs);
+    --space-xs: var(--space-xs);
+    --space-s: var(--space-s);
+    --space-m: var(--space-m);
+    --space-l: var(--space-l);
+    --space-xl: var(--space-xl);
+    --space-2xl: var(--space-2xl);
+    --space-3xl: var(--space-3xl);
+    --space-4xl: var(--space-4xl);
+    --space-5xl: var(--space-5xl);
+    
   }
 }
