@@ -21,6 +21,6 @@
       --radius-#{$name}: #{$value};
     }
 
-    --font-family: "Outfit", system-ui, sans-serif;
+    --font-family: #{$body-font-family};
   }
 }
