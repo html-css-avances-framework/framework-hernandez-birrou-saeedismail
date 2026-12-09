@@ -10,8 +10,9 @@ Projet du module Langages HTML & CSS avancés (ESGI, 3AW).
 ## Membres et rôles
 
 | Prénom Nom | Compte GitHub | Ce que je réalise |
-|---|---|---|
-| … | … | … |
+| Marwane Birrou | Nacruw | Réalisation de la homepage |
+| Nicolas Hernandez | hernandeznicolasB | Réalisation de la page détails + l'en-tête de la homepage |
+| Yasmine Saeed Ismail | saeediyasmine | Réalisation de la page about-us + le footer et le bas de page de la homepage |
 
 ## Lancer le projet
 
