@@ -7,9 +7,9 @@
   }
 
   body {
-    font-family: var(--font-family);
-    font-size: var(--font-size-m);
-    line-height: 1.6;
+    font-family: var(--body-font-family);
+    font-size: var(--body-font-sizes-m);
+    line-height: 1.4;
     color: var(--color-text);
     background: var(--color-surface);
   }
@@ -17,15 +17,15 @@
   h1,
   h2,
   h3 {
-    line-height: 1.2;
+    line-height: 1.1;
   }
 
   h1 {
-    font-size: var(--font-size-xl);
+    font-size: var(--title-font-sizes-xl);
   }
 
   h2 {
-    font-size: var(--font-size-l);
+    font-size: var(--title-font-sizes-l);
   }
 
   a {
