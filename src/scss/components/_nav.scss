@@ -101,7 +101,7 @@
       background: none;
       cursor: pointer;
 
-      // style page active
+      // Page active
       &[aria-current="page"]::after {
         content: "";
         position: absolute;
@@ -147,6 +147,21 @@
     &__sublink {
       display: block;
       padding: var(--space-2xs) var(--space-xs);
+    }
+  }
+
+  @media (max-width: 40rem) {
+    .site-header__inner {
+      grid-template-columns: 1fr;
+      grid-template-areas:
+        "logo"
+        "nav"
+        "actions";
+      justify-items: center;
+    }
+
+    .nav__list {
+      justify-content: center;
     }
   }
 }

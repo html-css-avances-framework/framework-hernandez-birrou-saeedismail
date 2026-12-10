@@ -100,3 +100,188 @@
     }
   }
 }
+
+.hero__cover {
+  --hero-cover-accent: #ff9f0d;
+
+  display: grid;
+  position: relative;
+  isolation: isolate;
+  grid-template-columns: minmax(0, 20.25rem) minmax(0, 29.375rem);
+  align-items: start;
+  inline-size: min(100%, 46.375rem);
+  min-block-size: 27.75rem;
+  margin-inline: auto;
+  color: #fff;
+  font: 0.625rem/1.4 Arial, sans-serif;
+
+  &::before {
+    position: absolute;
+    z-index: -1;
+    inset: -8rem min(0px, calc((100% - 100vw) / 2)) 0;
+    background:
+      linear-gradient(90deg, #0f0f0f 30%, rgb(15 15 15 / 91%) 68%, rgb(15 15 15 / 93%)),
+      url("../img/bg_home_head.jpg") center 48% / cover no-repeat #0f0f0f;
+    content: "";
+  }
+
+  &__content {
+    padding-block-start: 4.25rem;
+  }
+
+  &__eyebrow {
+    margin-block-end: 0.3rem;
+    color: var(--hero-cover-accent);
+    font: 1.125rem/1.2 "Great Vibes", cursive;
+  }
+
+  h1 {
+    font-size: clamp(1.75rem, 3.2vw, 2.125rem);
+    font-weight: 700;
+    line-height: 1.12;
+
+    span {
+      color: var(--hero-cover-accent);
+    }
+  }
+
+  &__description {
+    margin-block: 1.2rem 1rem;
+  }
+
+  &__action {
+    display: inline-grid;
+    min-inline-size: 6.7rem;
+    min-block-size: 2.15rem;
+    place-items: center;
+    border-radius: 2rem;
+    background: var(--hero-cover-accent);
+    color: #fff;
+    text-decoration: none;
+
+    &:hover,
+    &:focus-visible {
+      color: #0f0f0f;
+    }
+  }
+
+  &__social {
+    position: absolute;
+    inset: 0.75rem auto auto -2rem;
+    display: grid;
+    justify-items: center;
+    gap: 0.55rem;
+    font-size: 0.5rem;
+
+    &::before,
+    &::after {
+      inline-size: 1px;
+      block-size: 5.5rem;
+      margin-block: 0 0.8rem;
+      background: #777;
+      content: "";
+    }
+
+    &::after {
+      margin-block: 1rem 0;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+
+      &:nth-of-type(2) {
+        color: var(--hero-cover-accent);
+      }
+    }
+  }
+
+  &__art {
+    position: relative;
+    inline-size: min(calc(100% + 3.25rem), 29.375rem);
+    aspect-ratio: 47 / 35;
+    overflow: clip;
+    margin-block-start: 1.95rem;
+
+    &::before {
+      position: absolute;
+      inset: 3% auto auto 2%;
+      inline-size: 70%;
+      aspect-ratio: 1;
+      border: 1px solid #fff;
+      border-radius: 50%;
+      content: "";
+    }
+
+    img {
+      position: absolute;
+      max-inline-size: none;
+    }
+  }
+
+  &__plate {
+    inset: -63% auto auto -3%;
+    inline-size: 98%;
+  }
+
+  &__leaf {
+    inset: 13% auto auto 40%;
+    inline-size: 76%;
+    rotate: 90deg;
+    scale: 1 1;
+  }
+
+  &__dish-one {
+    inset: 8% auto auto 6%;
+    inline-size: 16%;
+    clip-path: inset(0 29% 0 0);
+  }
+
+  &__dish-two {
+    inset: 33% auto auto -0.5%;
+    inline-size: 9%;
+  }
+
+  &__dish-three {
+    inset: 55% auto auto 0.5%;
+    inline-size: 8%;
+  }
+
+  &__dish-four {
+    inset: 74% auto auto 8.5%;
+    inline-size: 3%;
+  }
+
+  @media (max-width: 52rem) {
+    &__social {
+      display: none;
+    }
+
+    &__art {
+      inline-size: 100%;
+    }
+  }
+
+  @media (max-width: 40rem) {
+    grid-template-columns: minmax(0, 1fr);
+    justify-items: center;
+    padding-block-end: 1.5rem;
+    text-align: center;
+
+    &::before {
+      inset-block-start: -10rem;
+    }
+
+    &__content {
+      padding-block-start: 1.5rem;
+    }
+
+    &__art {
+      max-inline-size: 26rem;
+    }
+  }
+}
+
+body:has(.hero__cover) {
+  overflow-x: clip;
+}
