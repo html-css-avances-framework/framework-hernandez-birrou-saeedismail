@@ -1,0 +1,136 @@
+.foodtuck-header {
+  position: relative;
+  z-index: 1;
+  display: grid;
+  grid-template-columns: 1fr auto;
+  align-content: start;
+  align-items: center;
+  inline-size: min(100% - 2rem, 46.375rem);
+  min-block-size: 5.875rem;
+  margin-inline: auto;
+  padding-block-start: 1.5rem;
+  color: #fff;
+  font: 0.625rem/1.4 Arial, sans-serif;
+
+  a {
+    color: inherit;
+    text-decoration: none;
+  }
+
+  &__brand {
+    grid-column: 1 / -1;
+    justify-self: center;
+    font-size: 0.875rem;
+    font-weight: 700;
+
+    span {
+      color: #ff9f0d;
+    }
+  }
+
+  &__links,
+  &__tools {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: clamp(0.65rem, 1.7vw, 1.15rem);
+  }
+
+  &__links a {
+    position: relative;
+
+    &:hover,
+    &:focus-visible {
+      color: #ff9f0d;
+    }
+
+    &[aria-current="page"]::after {
+      position: absolute;
+      inset: 100% auto auto 50%;
+      inline-size: 0.25rem;
+      block-size: 0.25rem;
+      border-radius: 50%;
+      background: #ff9f0d;
+      content: "";
+      translate: -50% 0;
+    }
+  }
+
+  &__tools {
+    gap: 0.4rem;
+  }
+
+  &__search {
+    display: flex;
+    align-items: center;
+    inline-size: 11rem;
+    min-block-size: 1.95rem;
+    padding-inline: 0.8rem;
+    border: 1px solid #98610a;
+    border-radius: 2rem;
+
+    input {
+      inline-size: 100%;
+      min-inline-size: 0;
+      padding: 0;
+      border: 0;
+      background: transparent;
+      color: inherit;
+
+      &::placeholder {
+        color: #ddd;
+      }
+    }
+
+    button {
+      position: relative;
+      flex: none;
+      inline-size: 0.8rem;
+      block-size: 0.8rem;
+      padding: 0;
+      border: 1px solid currentcolor;
+      border-radius: 50%;
+      background: transparent;
+      color: inherit;
+      cursor: pointer;
+
+      &::after {
+        position: absolute;
+        inset: 100% auto auto 85%;
+        inline-size: 0.3rem;
+        border-block-start: 1px solid currentcolor;
+        content: "";
+        rotate: 45deg;
+      }
+    }
+  }
+
+  &__bag {
+    position: relative;
+    inline-size: 0.7rem;
+    block-size: 0.55rem;
+    border: 1px solid currentcolor;
+    border-radius: 0.0625rem;
+
+    &::before {
+      position: absolute;
+      inset: -0.25rem 0.15rem auto;
+      block-size: 0.25rem;
+      border: 1px solid currentcolor;
+      border-block-end: 0;
+      border-radius: 0.25rem 0.25rem 0 0;
+      content: "";
+    }
+  }
+
+  @media (max-width: 40rem) {
+    grid-template-columns: 1fr;
+    row-gap: 0.65rem;
+    justify-items: center;
+    padding-block: 0.85rem;
+
+    &__links {
+      justify-content: center;
+    }
+  }
+}

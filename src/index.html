@@ -13,19 +13,51 @@
   </head>
   <body>
     <a class="visually-hidden" href="#content">Aller au contenu</a>
-    <header class="container">
-      <nav aria-label="Navigation principale">
-        <a href="index.html">Accueil</a>
-        <a href="style-guide.html">Guide de style</a>
+    <header class="foodtuck-header">
+      <a class="foodtuck-header__brand" href="index.html"><span>Food</span>tuck</a>
+      <nav class="foodtuck-header__links" aria-label="Navigation principale">
+        <a href="index.html" aria-current="page">Home</a>
+        <a href="#home-menu">Menu</a>
+        <a href="blog-page.html">Blog</a>
+        <a href="style-guide.html">Pages</a>
+        <a href="#home-about">About ⌄</a>
+        <a href="#home-menu">Shop</a>
+        <a href="#footer">Contact</a>
       </nav>
+      <div class="foodtuck-header__tools">
+        <form class="foodtuck-header__search" action="blog-page.html" role="search">
+          <input type="search" name="q" placeholder="Search..." aria-label="Rechercher">
+          <button type="submit" aria-label="Lancer la recherche"></button>
+        </form>
+        <a class="foodtuck-header__bag" href="#home-menu" aria-label="Voir les produits"></a>
+      </div>
     </header>
     <main id="content" class="container stack">
 
-    <section class="">
+    <section class="hero__cover" aria-labelledby="home-cover-title">
+      <div class="hero__cover__social" aria-label="Réseaux sociaux">
+        <a href="https://www.facebook.com/" aria-label="Facebook">f</a>
+        <a href="https://twitter.com/" aria-label="Twitter">♥</a>
+        <a href="https://www.pinterest.com/" aria-label="Pinterest">℘</a>
+      </div>
+      <div class="hero__cover__content">
+        <p class="hero__cover__eyebrow">Its Quick &amp; Amusing!</p>
+        <h1 id="home-cover-title"><span>The</span> Art of speed<br>food Quality</h1>
+        <p class="hero__cover__description">Lorem ipsum dolor sit amet, consectetur adipiscing elit.<br>Varius sed pharetra dictum neque massa congue</p>
+        <button type="button" class="button button--primary">See Menu</button>
+      </div>
+      <div class="hero__cover__art">
+        <img class="hero__cover__leaf" src="img/feuille_assiette_big.png" alt="Feuilles">
+        <img class="hero__cover__plate" src="img/assiette_big_1.png" alt="Assiette de riz aux légumes et aux œufs">
+        <img class="hero__cover__dish-one" src="img/assiette_small_1.png" alt="Assiette 2">
+        <img class="hero__cover__dish-two" src="img/assiette_small_2.png" alt="Assiette 3">
+        <img class="hero__cover__dish-three" src="img/assiette_small_3.png" alt="Assiette 4">
+        <img class="hero__cover__dish-four" src="img/assiette_small_4.png" alt="Assiette 5">
+      </div>
     </section>
 
 <!-- About us -->
-    <section class="hero__about">
+    <section class="hero__about" id="home-about">
       <div class="hero__about__content">
         <span class="hero__about__eyebrow">About us</span>
         <h2><span>We</span> Create the best foody product</h2>
@@ -39,9 +71,9 @@
       </div>
       
       <div class="hero__about__gallery">
-        <img src="img/toastmiam.jpg" width="740" height="370" alt="">
-        <img src="img/manger.jpg" width="360" height="216" alt="">
-        <img src="img/dwich.jpg" width="360" height="216" alt="">
+        <img src="img/toastmiam.jpg" width="740" height="370" alt="Toast avec oeuf">
+        <img src="img/manger.jpg" width="360" height="216" alt="Plat assiette nems je sais pas">
+        <img src="img/dwich.jpg" width="360" height="216" alt="Un Sandwich miam">
       </div>
     </section>
 
@@ -127,7 +159,7 @@
 <!-- Menu -->
     <section class="">
       <span>Choose & pick</span>
-      <h2>From Our Menu</h2>
+      <h2 id="home-menu">From Our Menu</h2>
 
       <section>
         <ul>
