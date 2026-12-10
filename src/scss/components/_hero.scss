@@ -288,7 +288,10 @@ body:has(.hero__cover) {
 
 
 .hero__food-category,
-.hero__why-choose-us {
+.hero__why-choose-us,
+.hero__menu,
+.hero__chefs,
+.hero__review {
   --hero-section-accent: var(--color-primary-contrast);
 
   position: relative;
@@ -328,7 +331,10 @@ body:has(.hero__cover) {
 }
 
 .hero__food-category__eyebrow,
-.hero__why-choose-us__eyebrow {
+.hero__why-choose-us__eyebrow,
+.hero__menu__eyebrow,
+.hero__chefs__eyebrow,
+.hero__review__eyebrow {
   margin-block-end: 0.35rem;
   color: var(--hero-section-accent);
   font: 1.0625rem/1.2 "Great Vibes", "Brush Script MT", cursive;
@@ -541,6 +547,374 @@ body:has(.hero__cover) {
 
     &__description {
       font-size: 0.8125rem;
+    }
+  }
+}
+
+.hero__stats {
+  position: relative;
+  isolation: isolate;
+  margin-block-start: calc(-1 * var(--space-m, 0px));
+  padding-block: 3.5rem;
+  color: var(--color-white);
+  font-family: Arial, sans-serif;
+  text-align: center;
+
+  &::before {
+    position: absolute;
+    z-index: -1;
+    inset: 0 min(0px, calc((100% - 100vw) / 2));
+    background:
+      linear-gradient(rgb(15 15 15 / 78%), rgb(15 15 15 / 88%)),
+      url("../img/saumon.jpg") center 48% / cover no-repeat var(--color-primary);
+    content: "";
+  }
+
+  &__list {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 1rem;
+    inline-size: min(100%, 46.5rem);
+    margin-inline: auto;
+
+    dt {
+      display: grid;
+      justify-items: center;
+      gap: 0.65rem;
+      font-size: 0.8125rem;
+      font-weight: 700;
+    }
+
+    dd {
+      margin-block-start: 0.55rem;
+      font-size: 1.3125rem;
+      font-weight: 700;
+    }
+
+    svg {
+      inline-size: 4rem;
+      block-size: 4rem;
+      fill: none;
+      stroke: var(--color-primary-contrast);
+      stroke-width: 1.8;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+    }
+  }
+
+  @media (max-width: 40rem) {
+    padding-block: 2rem;
+
+    &__list {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      row-gap: 1.5rem;
+    }
+  }
+}
+
+.hero__menu {
+  isolation: isolate;
+  margin-block-start: calc(-1 * var(--space-m, 0px));
+  padding-block: 3.75rem 2.85rem;
+
+  > h2,
+  &__eyebrow {
+    text-align: center;
+  }
+
+  &__categories,
+  &__dishes {
+    display: grid;
+    padding: 0;
+    list-style: none;
+  }
+
+  &__categories {
+    grid-template-columns: repeat(7, minmax(0, 1fr));
+    inline-size: min(100%, 37.25rem);
+    margin-block: 1.75rem;
+    font-size: 0.6875rem;
+  }
+
+  &__category--active {
+    color: var(--hero-section-accent);
+    font-weight: 700;
+  }
+
+  &__layout {
+    display: grid;
+    grid-template-columns: minmax(0, 15.75rem) minmax(0, 1fr);
+    gap: 1.25rem;
+  }
+
+  &__art {
+    display: grid;
+    aspect-ratio: 252 / 211;
+    place-items: center;
+    background: url("../img/fougere.png") center / contain no-repeat;
+
+    img {
+      inline-size: 100%;
+      block-size: 100%;
+      object-fit: contain;
+    }
+  }
+
+  &__dishes {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    align-content: start;
+    gap: 0.95rem 0.85rem;
+  }
+
+  &__dish {
+    display: grid;
+    grid-template-columns: 2.6rem minmax(0, 1fr);
+    gap: 0.3rem;
+
+    img {
+      aspect-ratio: 1;
+    }
+
+    h3 {
+      font-size: 0.6875rem;
+      line-height: 1.15;
+    }
+
+    p {
+      margin-block: 0.17rem;
+      font-size: 0.5rem;
+    }
+
+    strong {
+      display: block;
+      color: var(--hero-section-accent);
+      font-size: 0.625rem;
+      line-height: 1.1;
+    }
+  }
+
+  @media (max-width: 42rem) {
+    &__categories {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 0.65rem 1rem;
+    }
+
+    &__layout {
+      grid-template-columns: minmax(0, 1fr);
+    }
+
+    &__art {
+      inline-size: min(100%, 15.75rem);
+      margin-inline: auto;
+    }
+  }
+
+  @media (max-width: 28rem) {
+    &__dishes {
+      grid-template-columns: minmax(0, 1fr);
+    }
+
+    &__dish {
+      gap: 0.55rem;
+
+      h3,
+      strong {
+        font-size: 0.8125rem;
+      }
+
+      p {
+        font-size: 0.6875rem;
+      }
+    }
+  }
+}
+
+.hero__chefs,
+.hero__review {
+  isolation: isolate;
+  inline-size: min(100%, 42.25rem);
+  margin-block-start: calc(-1 * var(--space-m, 0px));
+}
+
+.hero__chefs {
+  padding-block: 2.125rem 1.875rem;
+  text-align: center;
+
+  &::after {
+    position: absolute;
+    z-index: -1;
+    inset-block-start: 7.5rem;
+    inset-inline-end: 100%;
+    inline-size: min(13rem, max(0px, calc((100vw - 100%) / 2)));
+    block-size: 15rem;
+    background: url("../img/fougere.png") right top / 18rem auto no-repeat;
+    opacity: 0.24;
+    pointer-events: none;
+    content: "";
+  }
+
+  &__grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 0.75rem;
+    margin-block: 1.8rem;
+    padding: 0;
+    list-style: none;
+  }
+
+  &__card {
+    position: relative;
+    overflow: hidden;
+    border-radius: 0.1875rem;
+    text-align: start;
+
+    img {
+      aspect-ratio: 4 / 5;
+    }
+
+    figcaption {
+      position: absolute;
+      inset: auto auto 0 0;
+      display: grid;
+      gap: 0.1rem;
+      min-inline-size: 58%;
+      padding: 0.25rem 0.625rem;
+      background: var(--color-white);
+      color: var(--color-primary);
+      font-size: 0.5rem;
+    }
+
+    strong {
+      font-size: 0.625rem;
+    }
+  }
+
+  &__more {
+    min-block-size: 1.625rem;
+    padding-inline: 1.3rem;
+    border: 1px solid #98610a;
+    border-radius: 2rem;
+    background: transparent;
+    color: inherit;
+    font: 0.5625rem/1.2 Arial, sans-serif;
+  }
+
+  @media (max-width: 40rem) {
+    &::after {
+      display: none;
+    }
+
+    &__grid {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+  }
+}
+
+.hero__review {
+  padding-block: 1.875rem 1.5rem;
+
+  &__card {
+    position: relative;
+    display: grid;
+    justify-items: center;
+    inline-size: min(100%, 27.8rem);
+    min-block-size: 14.45rem;
+    margin: 4rem auto 0;
+    padding: 3.25rem clamp(1rem, 5vw, 3.25rem) 1rem;
+    background: var(--color-white);
+    box-shadow: 0 0 2.5rem rgb(255 255 255 / 20%);
+    color: #333;
+    text-align: center;
+
+    &::before {
+      position: absolute;
+      inset: 9% -16% 0 auto;
+      inline-size: 43%;
+      background: url("../img/alola.png") center / contain no-repeat;
+      opacity: 0.09;
+      pointer-events: none;
+      content: "";
+    }
+
+    blockquote,
+    figcaption {
+      position: relative;
+    }
+
+    blockquote {
+      margin-block: 0.95rem 0.7rem;
+      font-size: 0.5625rem;
+      line-height: 1.45;
+    }
+
+    figcaption {
+      display: grid;
+      justify-items: center;
+      gap: 0.2rem;
+      font-size: 0.8125rem;
+    }
+  }
+
+  &__card &__avatar {
+    position: absolute;
+    inset: 0 auto auto 50%;
+    inline-size: 4.25rem;
+    aspect-ratio: 1;
+    border-radius: 50%;
+    translate: -50% -50%;
+  }
+
+  &__quote,
+  &__rating {
+    color: var(--hero-section-accent);
+    line-height: 1;
+  }
+
+  &__quote {
+    font: 1.625rem/1 Georgia, serif;
+  }
+
+  &__rating {
+    font-size: 1.0625rem;
+
+    span {
+      color: #ddd;
+    }
+  }
+
+  &__role {
+    color: #707070;
+    font-size: 0.5625rem;
+  }
+
+  &__dots {
+    display: flex;
+    justify-content: center;
+    gap: 0.25rem;
+    margin-block-start: 1.8rem;
+
+    span {
+      inline-size: 0.5rem;
+      aspect-ratio: 1;
+      border-radius: 50%;
+      background: var(--hero-section-accent);
+      opacity: 0.32;
+    }
+
+    span:first-child {
+      opacity: 1;
+    }
+  }
+
+  @media (max-width: 40rem) {
+    &__card::before {
+      inset-inline-end: 0;
+    }
+
+    &__card blockquote {
+      font-size: 0.75rem;
     }
   }
 }
