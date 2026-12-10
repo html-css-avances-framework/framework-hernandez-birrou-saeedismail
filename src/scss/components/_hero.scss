@@ -1,0 +1,114 @@
+.hero__about {
+  --hero-about-accent: var(--color-primary-contrast);
+
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  align-items: start;
+  padding: clamp(2rem, 5vw, 3.5rem) 1rem 1.5rem;
+  background: var(--color-primary);
+  color: var(--color-white);
+  font-family: Arial, sans-serif;
+
+  &__content,
+  &__gallery {
+    width: 100%;
+    max-width: 23rem;
+  }
+
+  &__content {
+    justify-self: end;
+    padding-inline-end: clamp(1.25rem, 4vw, 3.25rem);
+  }
+
+  &__eyebrow {
+    display: block;
+    margin-block-end: 0.4rem;
+    color: var(--hero-about-accent);
+    font: italic 1.125rem/1.2 "Great Vibes", "Brush Script MT", cursive;
+  }
+
+  h2 {
+    margin: 0 0 1rem;
+    font-size: clamp(1.5rem, 3vw, 1.75rem);
+    font-weight: 700;
+    line-height: 1.15;
+
+    span {
+      color: var(--hero-about-accent);
+    }
+  }
+
+  p {
+    margin: 0;
+    font-size: 0.625rem;
+    line-height: 1.35;
+  }
+
+  ul {
+    display: grid;
+    gap: 0.75rem;
+    margin: 1.125rem 0 1rem;
+    padding: 0;
+    list-style: none;
+    font-size: 0.6875rem;
+  }
+
+  li {
+    display: flex;
+    align-items: baseline;
+    gap: 0.5rem;
+  }
+
+  &__check {
+    flex: none;
+    width: 0.55rem;
+    height: 0.3rem;
+    border-bottom: 2px solid currentcolor;
+    border-left: 2px solid currentcolor;
+    transform: translateY(-0.15rem) rotate(-45deg);
+  }
+
+  button {
+    min-height: 2.125rem;
+    padding: 0.5rem 1.9rem;
+    border: 0;
+    border-radius: 2rem;
+    background: var(--hero-about-accent);
+    color: var(--color-white);
+    font: inherit;
+    font-size: 0.625rem;
+    cursor: pointer;
+  }
+
+  &__gallery {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 0.5rem;
+
+    img {
+      display: block;
+      width: 100%;
+      height: auto;
+      aspect-ratio: 5 / 3;
+      border-radius: 0.25rem;
+      background: var(--color-gray-1);
+      object-fit: cover;
+    }
+
+    img:first-child {
+      grid-column: 1 / -1;
+      aspect-ratio: 2;
+    }
+  }
+
+  @media (max-width: 40rem) {
+    grid-template-columns: minmax(0, 1fr);
+    justify-items: center;
+    gap: 1.5rem;
+
+    &__content {
+      justify-self: center;
+      padding-inline-end: 0;
+    }
+  }
+}
