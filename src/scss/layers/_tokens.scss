@@ -27,13 +27,15 @@
 
     // TOKEN SÉMANTIQUES
 
+
+    
     // Couleurs de texte
-    --color-text: var(--color-black);
-    --color-text-muted: var(--color-gray-2);
+    --color-text: var(--color-white);
+    --color-text-muted: var(--color-gray-4);
 
     //Couleurs de fond
-    --background-color-primary: var(--color-white);
-    --background-color-secondary: var(--color-primary);
+    --background-color-primary: var(--color-primary);
+    --background-color-secondary: var(--color-white);
 
     // Couleurs d'état
     --color-success: var(--color-green);
@@ -72,6 +74,15 @@
     --text-color-button-disabled-green: var(--color-white);
     --text-color-button-disabled-gold: var(--color-white);
 
+    // Nav
+    --text-color-nav: var(--color-white);
+    --text-color-nav-hover: var(--color-primary-contrast);
+    --text-color-logo-accent: var(--color-primary-contrast);
+    --color-nav-indicator: var(--color-primary-contrast);
+    --bg-color-nav-submenu: var(--background-color-secondary);
+    --border-color-nav-submenu: var(--color-gray-1);
+    --border-color-search: var(--color-primary-contrast);
+
     // Radius
     --radius-button: var(--radius-m);
     --extra-radius-button: var(--radius-l);
@@ -91,17 +102,6 @@
     --title-font-sizes-m: var(--title-font-size-m);
     --title-font-sizes-l: var(--title-font-size-l);
 
-    // Espacements
-    --space-2xs: var(--space-2xs);
-    --space-xs: var(--space-xs);
-    --space-s: var(--space-s);
-    --space-m: var(--space-m);
-    --space-l: var(--space-l);
-    --space-xl: var(--space-xl);
-    --space-2xl: var(--space-2xl);
-    --space-3xl: var(--space-3xl);
-    --space-4xl: var(--space-4xl);
-    --space-5xl: var(--space-5xl);
-    
+
   }
 }
