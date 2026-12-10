@@ -68,6 +68,14 @@ $body-font-sizes: (
   "xl": clamp(0.875rem, 0.8393rem + 0.1116vw, 1rem),
 );
 
+$icon-sizes: (
+  "xs": 0.75rem,
+  "s": 1rem,
+  "m": 1.25rem,
+  "l": 2rem,
+  "xl": 4.5rem
+);
+
 $radius: (
   "s": 0.25rem,
   "m": 0.375rem,

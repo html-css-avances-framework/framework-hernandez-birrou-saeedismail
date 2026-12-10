@@ -22,12 +22,15 @@
       --radius-#{$name}: #{$value};
     }
 
-    --font-title: #{$title-font-family};
-    --font-body: #{$body-font-family};
+    @each $name, $value in $icon-sizes {
+      --icon-size-#{$name}: #{$value};
+    }
 
     // TOKEN SÉMANTIQUES
 
 
+    --font-title: #{$title-font-family};
+    --font-body: #{$body-font-family};
     
     // Couleurs de texte
     --color-text: var(--color-white);
