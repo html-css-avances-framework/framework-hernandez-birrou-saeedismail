@@ -1,0 +1,16 @@
+@use "../abstracts" as *;
+
+@layer components {
+  .icon {
+    inline-size: var(--icon-size-m);
+    block-size: var(--icon-size-m);
+    flex-shrink: 0;
+
+    @each $name in ("xs", "s", "m", "l", "xl") {
+      &--#{$name} {
+        inline-size: var(--icon-size-#{$name});
+        block-size: var(--icon-size-#{$name});
+      }
+    }
+  }
+}
