@@ -13,23 +13,67 @@
   </head>
   <body>
     <a class="visually-hidden" href="#content">Aller au contenu</a>
-    <header class="foodtuck-header">
-      <a class="foodtuck-header__brand" href="index.html"><span>Food</span>tuck</a>
-      <nav class="foodtuck-header__links" aria-label="Navigation principale">
-        <a href="index.html" aria-current="page">Home</a>
-        <a href="#home-menu">Menu</a>
-        <a href="blog-page.html">Blog</a>
-        <a href="style-guide.html">Pages</a>
-        <a href="#home-about">About ⌄</a>
-        <a href="#home-menu">Shop</a>
-        <a href="#footer">Contact</a>
-      </nav>
-      <div class="foodtuck-header__tools">
-        <form class="foodtuck-header__search" action="blog-page.html" role="search">
-          <input type="search" name="q" placeholder="Search..." aria-label="Rechercher">
-          <button type="submit" aria-label="Lancer la recherche"></button>
-        </form>
-        <a class="foodtuck-header__bag" href="#home-menu" aria-label="Voir les produits"></a>
+    <header class="site-header" id="site-header">
+      <div class="container site-header__inner">
+        <a class="logo" href="index.html" aria-label="Foodtuck, accueil">
+          <span class="logo__accent">Food</span>tuck
+        </a>
+
+        <nav class="nav" id="nav" aria-label="Navigation principale">
+          <ul class="nav__list">
+            <li class="nav__item">
+              <a class="nav__link" href="index.html" aria-current="page">Home</a>
+            </li>
+            <li class="nav__item"><a class="nav__link" href="#menu">Menu</a></li>
+            <li class="nav__item"><a class="nav__link" href="#blog">Blog</a></li>
+            <li class="nav__item"><a class="nav__link" href="#">Pages</a></li>
+            <li class="nav__item nav__item--dropdown">
+              <button
+                class="nav__link nav__toggle"
+                type="button"
+                aria-expanded="false"
+                aria-controls="nav-about"
+              >
+                About
+                <svg class="nav__chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+                  <path d="m6 9 6 6 6-6" />
+                </svg>
+              </button>
+              <ul class="nav__submenu" id="nav-about">
+                <li><a class="nav__sublink" href="#">Our Story</a></li>
+                <li><a class="nav__sublink" href="#">Our Chefs</a></li>
+              </ul>
+            </li>
+            <li class="nav__item"><a class="nav__link" href="#">Shop</a></li>
+            <li class="nav__item"><a class="nav__link" href="#newsletter">Contact</a></li>
+          </ul>
+        </nav>
+
+        <div class="site-header__actions">
+          <form class="search" id="search" role="search" action="#">
+            <label class="visually-hidden" for="search-input">Search</label>
+            <input
+              class="search__input"
+              type="search"
+              id="search-input"
+              name="q"
+              placeholder="Search..."
+            />
+            <button class="search__button" type="submit" aria-label="Search">
+              <svg class="search__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true" focusable="false">
+                <circle cx="11" cy="11" r="7" />
+                <path d="m20 20-4-4" />
+              </svg>
+            </button>
+          </form>
+
+          <a class="site-header__cart" href="#" aria-label="Cart">
+            <svg class="site-header__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+              <path d="M6 8h12l1 12H5L6 8Z" />
+              <path d="M9 8a3 3 0 0 1 6 0" />
+            </svg>
+          </a>
+        </div>
       </div>
     </header>
     <main id="content" class="container stack">

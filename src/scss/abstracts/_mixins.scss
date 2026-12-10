@@ -1,7 +1,7 @@
 // Anneau de focus commun à tous les éléments interactifs
-@mixin focus-ring {
+@mixin focus-ring($color: var(--color-primary)) {
   &:focus-visible {
-    outline: 3px solid var(--color-primary);
+    outline: 3px solid $color;
     outline-offset: 3px;
   }
 }
