@@ -1,6 +1,5 @@
 @use "../abstracts" as *;
 
-// Lien entre le nom du modificateur et le nom du token de texte
 $button-colors: (
   "primary": "orange",
   "secondary": "green",
@@ -14,16 +13,20 @@ $button-colors: (
     display: inline-flex;
     align-items: center;
     justify-content: center;
+    width: 190px;
+    height: 60px;
     gap: var(--space-2xs);
     padding: var(--space-2xs) var(--space-s);
     border: 1px solid var(--_border);
-    border-radius: var(--radius-button);
+    border-radius: var(--extra-radius-button); 
     background: var(--_bg);
     color: var(--_text);
     font-family: var(--body-font-family);
     font-size: var(--body-font-sizes-s);
-    font-weight: 600;
+    font-weight: 500;
+    line-height: 1.2;
     text-decoration: none;
+    white-space: nowrap;
     cursor: pointer;
     transition:
       background-color 0.2s ease,
@@ -40,11 +43,18 @@ $button-colors: (
 
     &--outline {
       background: transparent;
-      color: var(--_text-outline);
+      color: var(--_text);
     }
 
-    &--rounded {
-      border-radius: var(--extra-radius-button);
+    &--square {
+      border-radius: var(--radius-button);
+    }
+
+    &--icon {
+      inline-size: 2.25rem;
+      block-size: 2.25rem;
+      padding: 0;
+      border-radius: 50%;
     }
 
     &:hover:not(:disabled, [aria-disabled="true"]) {
