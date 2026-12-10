@@ -3,6 +3,8 @@
 @layer components {
 
     .site-header {
+    position: relative;
+    z-index: 10;
     padding-block: var(--space-xs);
     background: var(--background-color-primary);
     color: var(--text-color-nav);
