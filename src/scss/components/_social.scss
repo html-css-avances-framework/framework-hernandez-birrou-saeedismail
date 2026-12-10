@@ -1,0 +1,34 @@
+@use "../abstracts" as *;
+
+@layer components {
+  .social {
+    display: flex;
+    gap: var(--space-2xs);
+    margin: 0;
+    padding: 0;
+    list-style: none;
+
+    &__link {
+      display: grid;
+      place-items: center;
+      inline-size: 1.75rem;
+      block-size: 1.75rem;
+      background: var(--bg-color-social);
+      color: var(--text-color-social);
+      transition:
+        background-color 0.2s ease,
+        color 0.2s ease;
+
+      @include focus-ring(var(--color-primary));
+
+      &:hover {
+        background: var(--text-color-social);
+        color: var(--bg-color-social);
+      }
+    }
+
+    &--square &__link {
+      border-radius: var(--radius-s);
+    }
+  }
+}

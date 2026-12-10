@@ -1,0 +1,24 @@
+@use "../abstracts" as *;
+
+@layer components {
+  .link-list {
+    display: grid;
+    gap: var(--space-s);
+    margin: 0;
+    padding: 0;
+    list-style: none;
+
+    &__link {
+      color: var(--text-color-footer);
+      font-size: var(--body-font-sizes-s);
+      text-decoration: none;
+      transition: color 0.2s ease;
+
+      @include focus-ring(var(--text-color-accent));
+
+      &:hover {
+        color: var(--text-color-accent);
+      }
+    }
+  }
+}

@@ -1,0 +1,47 @@
+@use "../abstracts" as *;
+
+@layer components {
+  .post-list {
+    display: grid;
+    gap: var(--space-xs);
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+
+  .post-mini {
+    display: flex;
+    align-items: center;
+    gap: var(--space-xs);
+
+    &__image {
+      flex-shrink: 0;
+      inline-size: 2.5rem;
+      block-size: 2.5rem;
+      border-radius: var(--radius-s);
+      object-fit: cover;
+    }
+
+    &__text {
+      display: grid;
+    }
+
+    &__date {
+      color: var(--text-color-footer);
+      font-size: var(--body-font-sizes-s);
+    }
+
+    &__title {
+      color: var(--color-text);
+      font-size: var(--body-font-sizes-s);
+      text-decoration: none;
+      transition: color 0.2s ease;
+
+      @include focus-ring(var(--text-color-accent));
+
+      &:hover {
+        color: var(--text-color-accent);
+      }
+    }
+  }
+}

@@ -1,0 +1,33 @@
+@use "../abstracts" as *;
+
+@layer components {
+  .opening-hours {
+    display: flex;
+    align-items: center;
+    gap: var(--space-xs);
+
+    &__icon {
+      display: grid;
+      flex-shrink: 0;
+      place-items: center;
+      inline-size: 3rem;
+      block-size: 3rem;
+      background: var(--bg-color-button-primary);
+      color: var(--text-color-button-primary);
+    }
+
+    &__text {
+      font-size: var(--body-font-sizes-s);
+      line-height: 1.5;
+
+      p {
+        margin: 0;
+      }
+    }
+
+    &__title {
+      color: var(--color-text);
+      font-weight: 600;
+    }
+  }
+}

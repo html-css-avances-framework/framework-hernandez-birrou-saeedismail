@@ -1,27 +1,86 @@
+@use "../abstracts" as *;
+
 @layer components {
-  // La carte s'adapte à la largeur de son conteneur,
-  // pas à celle de l'écran (container query).
   .card {
-    container-type: inline-size;
-    border: 1px solid var(--color-border);
-    border-radius: var(--radius-l);
-    background: var(--color-surface-alt);
+    display: flex;
+    flex-direction: column;
     overflow: hidden;
+    border: 1px solid var(--border-color-card);
+    border-radius: var(--radius-s);
+
+    &__image {
+      display: block;
+      inline-size: 100%;
+      aspect-ratio: 4 / 3;
+      object-fit: cover;
+    }
 
     &__body {
-      display: grid;
-      gap: var(--space-s);
-      padding: var(--space-l);
+      display: flex;
+      flex: 1;
+      flex-direction: column;
+      gap: var(--space-2xs);
+      padding: var(--space-xs);
+    }
+
+    &__date {
+      color: var(--text-color-accent);
+      font-size: var(--body-font-sizes-s);
     }
 
     &__title {
-      font-size: var(--font-size-l);
+      margin: 0;
+      color: var(--color-text);
+      font-family: var(--title-font-family);
+      font-size: var(--body-font-sizes-l);
+      font-weight: 700;
+      line-height: 1.3;
     }
 
-    @container (width > 32rem) {
-      &__body {
-        grid-template-columns: 1fr auto;
-        align-items: center;
+    &__footer {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-block-start: auto;
+      padding-block-start: var(--space-xs);
+    }
+
+    &__link {
+      color: var(--color-text);
+      font-size: var(--body-font-sizes-s);
+      text-decoration: none;
+      transition: color 0.2s ease;
+
+      @include focus-ring(var(--text-color-accent));
+
+      &:hover {
+        color: var(--text-color-accent);
+      }
+    }
+
+    &__actions {
+      display: flex;
+      gap: var(--space-2xs);
+      margin: 0;
+      padding: 0;
+      color: var(--color-icon-accent);
+      list-style: none;
+    }
+
+    &__action {
+      display: grid;
+      place-items: center;
+      padding: var(--space-2xs);
+      border: 0;
+      background: none;
+      color: inherit;
+      cursor: pointer;
+      transition: color 0.2s ease;
+
+      @include focus-ring(var(--text-color-accent));
+
+      &:hover {
+        color: var(--color-text);
       }
     }
   }

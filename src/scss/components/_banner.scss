@@ -1,0 +1,99 @@
+@use "../abstracts" as *;
+
+@layer components {
+  .banner {
+    position: relative;
+    isolation: isolate;
+    display: grid;
+    align-items: center;
+    min-block-size: 22rem;
+
+    inline-size: 100vw;
+    margin-inline: calc(50% - 50vw);
+    overflow: hidden;
+    color: var(--color-text);
+
+    &::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      z-index: -1;
+      background: var(--bg-color-overlay);
+    }
+
+    &__image {
+      position: absolute;
+      inset: 0;
+      z-index: -2;
+      inline-size: 100%;
+      block-size: 100%;
+      object-fit: cover;
+    }
+
+    &__inner {
+      display: flex;
+      justify-content: flex-end;
+      padding-block: var(--space-3xl);
+    }
+
+    &__content {
+      max-inline-size: 30rem;
+      text-align: end;
+    }
+
+    &__title {
+      margin: 0;
+      font-family: var(--title-font-family);
+      font-size: var(--title-font-sizes-xl);
+      font-weight: 700;
+      line-height: 1.2;
+    }
+
+    &__text {
+      margin: 0;
+      color: var(--color-text-muted);
+      font-size: var(--body-font-sizes-s);
+      line-height: 1.6;
+    }
+
+    &__actions {
+      .button:not(.button--icon) {
+        inline-size: auto;
+        padding-inline: var(--space-m);
+      }
+
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: flex-end;
+      gap: var(--space-s);
+    }
+
+    &__play {
+      display: inline-flex;
+      align-items: center;
+      gap: var(--space-2xs);
+      color: var(--color-text);
+      font-size: var(--body-font-sizes-s);
+      font-weight: 600;
+      text-decoration: none;
+      transition: color 0.2s ease;
+
+      @include focus-ring(var(--text-color-accent));
+
+      &:hover {
+        color: var(--text-color-accent);
+      }
+    }
+
+    &__play-icon {
+      display: grid;
+      place-items: center;
+      inline-size: 2.25rem;
+      block-size: 2.25rem;
+      border-radius: 50%;
+      background: var(--bg-color-button-primary);
+      color: var(--text-color-button-primary);
+    }
+  }
+}

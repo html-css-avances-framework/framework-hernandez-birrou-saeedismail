@@ -1,10 +1,16 @@
 @use "../abstracts" as *;
 
 @layer components {
-  .icon {
+
+    .icon {
     inline-size: var(--icon-size-m);
     block-size: var(--icon-size-m);
     flex-shrink: 0;
+    fill: none;
+    stroke: currentcolor;
+    stroke-width: 2;
+    stroke-linecap: round;
+    stroke-linejoin: round;
 
     @each $name in ("xs", "s", "m", "l", "xl") {
       &--#{$name} {
@@ -12,5 +18,12 @@
         block-size: var(--icon-size-#{$name});
       }
     }
+  }
+
+  .icon-sprite {
+    position: absolute;
+    inline-size: 0;
+    block-size: 0;
+    overflow: hidden;
   }
 }

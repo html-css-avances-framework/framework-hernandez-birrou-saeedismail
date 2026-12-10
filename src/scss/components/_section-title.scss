@@ -1,0 +1,21 @@
+@use "../abstracts" as *;
+
+@layer components {
+
+    .section-title {
+    text-align: center;
+
+    &__eyebrow {
+      margin: 0;
+    }
+
+    &__title {
+      margin: 0;
+      color: var(--color-text);
+      font-family: var(--title-font-family);
+      font-size: var(--title-font-sizes-m);
+      font-weight: 700;
+      line-height: 1.2;
+    }
+  }
+}

@@ -1,0 +1,58 @@
+@use "../abstracts" as *;
+
+@layer components {
+  .footer {
+    position: relative;
+    overflow: clip;
+    padding-block-start: var(--space-xl);
+    color: var(--text-color-footer);
+
+    &__grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(11rem, 1fr));
+      gap: var(--space-l);
+      padding-block-end: var(--space-xl);
+    }
+
+    &__title {
+      margin: 0 0 var(--space-s);
+      color: var(--color-text);
+      font-family: var(--title-font-family);
+      font-size: var(--body-font-sizes-l);
+      font-weight: 700;
+    }
+
+    &__text {
+      margin: 0 0 var(--space-s);
+      font-size: var(--body-font-sizes-s);
+      line-height: 1.6;
+    }
+
+    &__bottom {
+      background: var(--bg-color-footer-bar);
+      color: var(--text-color-footer-bar);
+    }
+
+    &__bottom-inner {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: var(--space-xs);
+      padding-block: var(--space-xs);
+    }
+
+    &__copyright {
+      margin: 0;
+      font-size: var(--body-font-sizes-s);
+    }
+
+    &__leaf {
+      position: absolute;
+      inset-block-end: 0;
+      inset-inline-end: 0;
+      inline-size: 12rem;
+      pointer-events: none;
+    }
+  }
+}

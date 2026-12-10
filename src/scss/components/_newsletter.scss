@@ -1,0 +1,79 @@
+@use "../abstracts" as *;
+
+@layer components {
+  .newsletter {
+    &__inner {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: var(--space-m);
+      padding-block: var(--space-xl);
+      border-block-end: 1px solid;
+      border-image: linear-gradient(
+          90deg,
+          transparent,
+          var(--border-color-divider) 20%,
+          var(--border-color-divider) 80%,
+          transparent
+        )
+        1;
+    }
+
+    &__title {
+      margin: 0;
+      color: var(--color-text);
+      font-family: var(--title-font-family);
+      font-size: var(--title-font-sizes-2xs);
+      font-weight: 700;
+    }
+
+    &__subtitle {
+      margin: var(--space-2xs) 0 0;
+      color: var(--color-text-muted);
+      font-size: var(--body-font-sizes-s);
+    }
+
+    &__form {
+      display: flex;
+      inline-size: min(100%, 24rem);
+
+      .button {
+        --_bg: var(--color-white);
+        --_border: var(--color-white);
+        --_text: var(--color-primary-contrast);
+        --_bg-hover: var(--color-primary-contrast);
+        --_text-hover: var(--color-white);
+
+        inline-size: auto;
+        padding-inline: var(--space-s);
+        border-start-start-radius: 0;
+        border-end-start-radius: 0;
+        border-start-end-radius: var(--radius-s);
+        border-end-end-radius: var(--radius-s);
+      }
+    }
+
+    &__input {
+      flex: 1;
+      min-inline-size: 0;
+      padding: var(--space-2xs) var(--space-xs);
+      border: 1px solid var(--bg-color-button-primary);
+      border-start-start-radius: var(--radius-s);
+      border-end-start-radius: var(--radius-s);
+      background: var(--bg-color-button-primary);
+      color: var(--text-color-button-primary);
+      font-family: var(--body-font-family);
+      font-size: var(--body-font-sizes-s);
+
+      &::placeholder {
+        color: color-mix(in oklch, var(--text-color-button-primary), transparent 30%);
+      }
+
+      &:focus-visible {
+        outline: 3px solid var(--color-text);
+        outline-offset: 3px;
+      }
+    }
+  }
+}
