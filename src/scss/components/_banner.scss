@@ -37,14 +37,14 @@
     }
 
     &__content {
-      max-inline-size: 30rem;
+      max-inline-size: 45rem;
       text-align: end;
     }
 
     &__title {
       margin: 0;
       font-family: var(--title-font-family);
-      font-size: var(--title-font-sizes-xl);
+      font-size: var(--title-font-sizes-l);
       font-weight: 700;
       line-height: 1.2;
     }
