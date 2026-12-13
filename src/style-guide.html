@@ -3,52 +3,171 @@
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>Guide de style – Mon framework</title>
-    <meta name="description" content="Documentation des tokens et des composants du framework.">
+    <meta name="description" content="Guide des couleurs, de la typographie et des composants accessibles du site Foodtuck.">
+    <meta name="theme-color" content="#292929">
+    <title>Guide de style | Foodtuck</title>
+    <link rel="preload" href="assets/fonts/outfit-latin.woff2" as="font" type="font/woff2" crossorigin>
     <link rel="stylesheet" href="css/main.css">
     <script type="module" src="js/main.js"></script>
   </head>
   <body>
     <a class="visually-hidden" href="#content">Aller au contenu</a>
-    <header class="container">
-      <nav aria-label="Navigation principale">
-        <a href="index.html">Accueil</a>
-        <a href="style-guide.html" aria-current="page">Guide de style</a>
-      </nav>
+    <header class="site-header">
+      <div class="container site-header__inner">
+        <a class="logo" href="index.html" aria-label="Foodtuck, accueil">
+          <span class="logo__accent">Food</span>tuck
+        </a>
+        <nav class="nav" aria-label="Navigation principale">
+          <ul class="nav__list">
+            <li class="nav__item"><a class="nav__link" href="index.html">Accueil</a></li>
+            <li class="nav__item"><a class="nav__link" href="index.html#menu">Menu</a></li>
+            <li class="nav__item"><a class="nav__link" href="index.html#blog">Actualités</a></li>
+            <li class="nav__item"><a class="nav__link" href="style-guide.html" aria-current="page">Guide de style</a></li>
+          </ul>
+        </nav>
+        <div class="site-header__actions">
+          <a class="button button--primary" href="index.html">Voir le site</a>
+        </div>
+      </div>
     </header>
-    <main id="content" class="container stack">
-      <h1>Guide de style</h1>
 
-      <section class="stack" aria-labelledby="buttons-title">
-        <h2 id="buttons-title">Bouton</h2>
-        <p>Classe <code>.button</code>, variante <code>.button--ghost</code>.</p>
-        <p>
-          <button class="button" type="button">Action principale</button>
-          <button class="button button--ghost" type="button">Action secondaire</button>
-        </p>
+    <main id="content" class="container stack style-guide">
+      <header class="style-guide__intro">
+        <p class="eyebrow">Foodtuck · identité visuelle</p>
+        <h1>Guide de style</h1>
+        <p class="style-guide__lead">Les couleurs, les textes et les composants qui donnent au site son apparence. Les exemples restent lisibles au clavier, sur mobile et avec les technologies d’assistance.</p>
+      </header>
+
+      <section class="style-guide__section" aria-labelledby="colors-title">
+        <div class="style-guide__section-heading">
+          <p class="eyebrow">01 · Palette</p>
+          <h2 id="colors-title">Couleurs</h2>
+          <p>Les noms et les valeurs sont indiqués en texte pour ne pas dépendre de la couleur seule.</p>
+        </div>
+        <ul class="style-guide__swatches">
+          <li class="style-guide__swatch style-guide__swatch--background">
+            <span class="style-guide__swatch-name">Fond principal</span>
+            <code>--color-primary</code>
+          </li>
+          <li class="style-guide__swatch style-guide__swatch--accent">
+            <span class="style-guide__swatch-name">Accent orange</span>
+            <code>--color-primary-contrast</code>
+          </li>
+          <li class="style-guide__swatch style-guide__swatch--surface">
+            <span class="style-guide__swatch-name">Surface claire</span>
+            <code>--color-white</code>
+          </li>
+          <li class="style-guide__swatch style-guide__swatch--muted">
+            <span class="style-guide__swatch-name">Texte secondaire</span>
+            <code>--color-gray-4</code>
+          </li>
+        </ul>
       </section>
 
-      <section class="stack" aria-labelledby="cards-title">
-        <h2 id="cards-title">Carte</h2>
-        <p>Classe <code>.card</code> : sa mise en page dépend de la largeur de son conteneur.</p>
-        <div class="grid">
+      <section class="style-guide__section" aria-labelledby="type-title">
+        <div class="style-guide__section-heading">
+          <p class="eyebrow">02 · Lecture</p>
+          <h2 id="type-title">Typographie</h2>
+          <p>Une hiérarchie de titres claire et des paragraphes confortables à lire.</p>
+        </div>
+        <div class="style-guide__type-samples">
+          <div>
+            <p class="style-guide__sample-label">Style de titre principal</p>
+            <h3 class="style-guide__display">Une cuisine pleine de caractère</h3>
+          </div>
+          <div>
+            <p class="style-guide__sample-label">Style de titre de section</p>
+            <h3 class="style-guide__subheading">Des produits frais, chaque jour</h3>
+          </div>
+          <div>
+            <p class="style-guide__sample-label">Texte courant</p>
+            <p>La typographie Outfit accompagne les contenus du site. La taille du texte s’adapte à l’écran et conserve un interligne généreux.</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="style-guide__section" aria-labelledby="buttons-title">
+        <div class="style-guide__section-heading">
+          <p class="eyebrow">03 · Actions</p>
+          <h2 id="buttons-title">Boutons</h2>
+          <p>Chaque action possède un libellé explicite et un indicateur de focus visible.</p>
+        </div>
+        <div class="style-guide__examples" role="group" aria-label="Exemples de boutons">
+          <button class="button button--primary" type="button">Action principale</button>
+          <button class="button button--primary button--outline" type="button">Action discrète</button>
+          <button class="button" type="button" disabled>Action indisponible</button>
+        </div>
+      </section>
+
+      <section class="style-guide__section" aria-labelledby="cards-title">
+        <div class="style-guide__section-heading">
+          <p class="eyebrow">04 · Contenu</p>
+          <h2 id="cards-title">Cartes</h2>
+          <p>Les cartes s’adaptent à la largeur disponible et gardent leurs actions regroupées.</p>
+        </div>
+        <div class="style-guide__cards">
           <article class="card">
             <div class="card__body">
-              <h3 class="card__title">Titre de la carte</h3>
-              <p>Texte de la carte.</p>
+              <p class="card__date">À découvrir</p>
+              <h3 class="card__title">La carte sans image</h3>
+              <p>Un composant flexible pour présenter une actualité ou un plat.</p>
+              <footer class="card__footer">
+                <a class="card__link" href="index.html#blog">Lire les actualités</a>
+              </footer>
+            </div>
+          </article>
+          <article class="card">
+            <div class="card__body">
+              <p class="card__date">Exemple de contenu</p>
+              <h3 class="card__title">Un titre qui peut tenir sur plusieurs lignes</h3>
+              <p>Le texte reste lisible et ne déborde pas sur les petits écrans.</p>
+              <footer class="card__footer">
+                <a class="card__link" href="index.html#menu">Voir le menu</a>
+              </footer>
             </div>
           </article>
         </div>
       </section>
 
-      <section class="stack" aria-labelledby="disclosure-title">
-        <h2 id="disclosure-title">Bloc repliable</h2>
-        <p>Web Component <code>&lt;fw-disclosure&gt;</code>, utilisable au clavier.</p>
-        <fw-disclosure>
-          <button class="button button--ghost" type="button">Afficher le détail</button>
-          <div><p>Contenu affiché au clic ou avec Entrée.</p></div>
+      <section class="style-guide__section" aria-labelledby="form-title">
+        <div class="style-guide__section-heading">
+          <p class="eyebrow">05 · Saisie</p>
+          <h2 id="form-title">Champs de formulaire</h2>
+          <p>Les champs ont des libellés visibles, des types adaptés et une validation native.</p>
+        </div>
+        <form class="style-guide__form" action="index.html#newsletter" method="get">
+          <div class="style-guide__field">
+            <label for="example-name">Nom</label>
+            <input id="example-name" name="name" autocomplete="name" type="text">
+          </div>
+          <div class="style-guide__field">
+            <label for="example-email">Adresse e-mail</label>
+            <input id="example-email" name="email" autocomplete="email" type="email" required>
+          </div>
+          <button class="button button--primary" type="submit">Envoyer</button>
+        </form>
+      </section>
+
+      <section class="style-guide__section" aria-labelledby="disclosure-title">
+        <div class="style-guide__section-heading">
+          <p class="eyebrow">06 · Interaction</p>
+          <h2 id="disclosure-title">Contenu repliable</h2>
+          <p>Le bouton indique son état et permet d’afficher ou de masquer le panneau au clavier.</p>
+        </div>
+        <fw-disclosure class="style-guide__disclosure">
+          <button class="button button--outline" type="button">Afficher les détails</button>
+          <div class="style-guide__panel">
+            <p>Le composant associe le bouton à son panneau et met à jour l’état développé après chaque activation.</p>
+          </div>
         </fw-disclosure>
       </section>
     </main>
+
+    <footer class="footer style-guide__footer">
+      <div class="container style-guide__footer-inner">
+        <p>Foodtuck · Guide de style</p>
+        <a class="link-list__link" href="#content">Retour en haut</a>
+      </div>
+    </footer>
   </body>
 </html>
