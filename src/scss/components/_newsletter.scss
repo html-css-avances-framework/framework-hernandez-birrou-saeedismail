@@ -41,9 +41,9 @@
       .button {
         --_bg: var(--color-white);
         --_border: var(--color-white);
-        --_text: var(--color-primary-contrast);
+        --_text: var(--color-primary);
         --_bg-hover: var(--color-primary-contrast);
-        --_text-hover: var(--color-white);
+        --_text-hover: var(--color-primary);
 
         inline-size: auto;
         padding-inline: var(--space-s);

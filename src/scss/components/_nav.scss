@@ -1,7 +1,6 @@
 @use "../abstracts" as *;
 
 @layer components {
-
     .site-header {
     position: relative;
     z-index: 10;
@@ -152,7 +151,7 @@
     }
   }
 
-  @media (max-width: 40rem) {
+  @media (width <= 40rem) {
     .site-header__inner {
       grid-template-columns: 1fr;
       grid-template-areas:

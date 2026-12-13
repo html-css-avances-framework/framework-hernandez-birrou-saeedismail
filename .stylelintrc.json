@@ -3,12 +3,14 @@
     "stylelint-config-standard-scss"
   ],
   "rules": {
+    "custom-property-pattern": "^(?:_[a-z0-9]+(?:-[a-z0-9]+)*|[a-z][a-z0-9]*(?:-[a-z0-9]+)*)$",
     "selector-class-pattern": [
-      "^[a-z][a-z0-9]*(-[a-z0-9]+)*(__[a-z0-9]+(-[a-z0-9]+)*)?(--[a-z0-9]+(-[a-z0-9]+)*)?$",
+      "^[a-z][a-z0-9]*(-[a-z0-9]+)*(?:__[a-z0-9]+(-[a-z0-9]+)*)*(?:--[a-z0-9]+(-[a-z0-9]+)*)?$",
       {
         "message": "Nommage BEM attendu : .bloc__element--modificateur"
       }
     ],
+    "no-descending-specificity": null,
     "declaration-no-important": true,
     "selector-max-id": 0,
     "max-nesting-depth": 3,

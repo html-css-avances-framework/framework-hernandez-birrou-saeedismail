@@ -36,7 +36,7 @@
     --color-text: var(--color-white);
     --color-text-muted: var(--color-gray-4);
 
-    //Couleurs de fond
+    // Couleurs de fond
     --background-color-primary: var(--color-primary);
     --background-color-secondary: var(--color-white);
 
@@ -50,29 +50,22 @@
     --bg-color-button-primary: var(--color-primary-contrast);
     --bg-color-button-secondary: var(--color-secondary);
     --bg-color-button-tertiary: var(--color-secondary-contrast);
-
     --bg-color-button-hover-primary: var(--color-orange-hover);
     --bg-color-button-hover-secondary: var(--color-green-hover);
     --bg-color-button-hover-tertiary: var(--color-white);
-
     --bg-color-button-disabled-primary: var(--color-orange-disabled);
     --bg-color-button-disabled-secondary: var(--color-green-disabled);
     --bg-color-button-disabled-tertiary: var(--color-gold-disabled);
-
-    --text-color-button-primary: var(--color-white);
-
-    --text-color-button-orange: var(--color-primary-contrast);
+    --text-color-button-primary: var(--color-primary);
+    --text-color-button-orange: var(--color-primary);
     --text-color-button-green: var(--color-secondary);
     --text-color-button-gold: var(--color-secondary-contrast);
-
     --border-color-button-primary: var(--color-primary-contrast);
     --border-color-button-secondary: var(--color-secondary);
     --border-color-button-tertiary: var(--color-secondary-contrast);
-
-    --text-color-button-hover-orange: var(--color-primary-contrast);
+    --text-color-button-hover-orange: var(--color-primary);
     --text-color-button-hover-green: var(--color-white);
     --text-color-button-hover-gold: var(--color-secondary-contrast);
-
     --text-color-button-disabled-orange: var(--color-orange-text-disabled);
     --text-color-button-disabled-green: var(--color-white);
     --text-color-button-disabled-gold: var(--color-white);
@@ -92,15 +85,15 @@
     --color-icon-accent: var(--color-primary-contrast);
     --text-color-footer: var(--color-gray-4);
     --bg-color-footer-bar: var(--color-primary-contrast);
-    --text-color-footer-bar: var(--color-white);
+    --text-color-footer-bar: var(--color-primary);
     --bg-color-social: var(--color-white);
     --text-color-social: var(--color-primary);
     --border-color-card: color-mix(in oklch, var(--color-white), transparent 70%);
     --border-color-divider: var(--color-primary-contrast);
     --bg-color-overlay: linear-gradient(
       90deg,
-      rgb(13 13 13 / 0.1) 0%,
-      rgb(13 13 13 / 0.85) 55%
+      rgb(13 13 13 / 10%) 0%,
+      rgb(13 13 13 / 85%) 55%
     );
 
     // Radius
@@ -114,7 +107,6 @@
     --body-font-sizes-m: var(--body-font-size-m);
     --body-font-sizes-l: var(--body-font-size-l);
     --body-font-sizes-xl: var(--body-font-size-xl);
-
     --title-font-family: #{$title-font-family};
     --title-font-sizes-2xs: var(--title-font-size-2xs);
     --title-font-sizes-xs: var(--title-font-size-xs);

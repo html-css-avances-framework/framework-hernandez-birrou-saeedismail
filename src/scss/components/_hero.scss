@@ -89,7 +89,7 @@
     }
   }
 
-  @media (max-width: 40rem) {
+  @media (width <= 40rem) {
     grid-template-columns: minmax(0, 1fr);
     justify-items: center;
     gap: 1.5rem;
@@ -121,7 +121,7 @@
     inset: -8rem min(0px, calc((100% - 100vw) / 2)) 0;
     background:
       linear-gradient(90deg, #0f0f0f 30%, rgb(15 15 15 / 91%) 68%, rgb(15 15 15 / 93%)),
-      url("../img/bg_home_head.jpg") center 48% / cover no-repeat #0f0f0f;
+      url("../img/bg_home_head.webp") center 48% / cover no-repeat #0f0f0f;
     content: "";
   }
 
@@ -187,6 +187,11 @@
     }
 
     a {
+      display: grid;
+      min-inline-size: 1.5rem;
+      min-block-size: 1.5rem;
+      place-items: center;
+      font-size: 1rem;
       color: inherit;
       text-decoration: none;
 
@@ -252,7 +257,7 @@
     inline-size: 3%;
   }
 
-  @media (max-width: 52rem) {
+  @media (width <= 52rem) {
     &__social {
       display: none;
     }
@@ -262,7 +267,7 @@
     }
   }
 
-  @media (max-width: 40rem) {
+  @media (width <= 40rem) {
     grid-template-columns: minmax(0, 1fr);
     justify-items: center;
     padding-block-end: 1.5rem;
@@ -399,7 +404,7 @@ body:has(.hero__cover) {
     }
   }
 
-  @media (max-width: 42rem) {
+  @media (width <= 42rem) {
     padding-block-end: 2.5rem;
 
     &::after {
@@ -534,7 +539,7 @@ body:has(.hero__cover) {
     }
   }
 
-  @media (max-width: 42rem) {
+  @media (width <= 42rem) {
     grid-template-columns: minmax(0, 1fr);
     justify-items: center;
     gap: 1.75rem;
@@ -602,7 +607,7 @@ body:has(.hero__cover) {
     }
   }
 
-  @media (max-width: 40rem) {
+  @media (width <= 40rem) {
     padding-block: 2rem;
 
     &__list {
@@ -693,7 +698,7 @@ body:has(.hero__cover) {
     }
   }
 
-  @media (max-width: 42rem) {
+  @media (width <= 42rem) {
     &__categories {
       display: flex;
       flex-wrap: wrap;
@@ -711,7 +716,7 @@ body:has(.hero__cover) {
     }
   }
 
-  @media (max-width: 28rem) {
+  @media (width <= 28rem) {
     &__dishes {
       grid-template-columns: minmax(0, 1fr);
     }
@@ -801,7 +806,7 @@ body:has(.hero__cover) {
     font: 0.5625rem/1.2 Arial, sans-serif;
   }
 
-  @media (max-width: 40rem) {
+  @media (width <= 40rem) {
     &::after {
       display: none;
     }
@@ -908,7 +913,7 @@ body:has(.hero__cover) {
     }
   }
 
-  @media (max-width: 40rem) {
+  @media (width <= 40rem) {
     &__card::before {
       inset-inline-end: 0;
     }
