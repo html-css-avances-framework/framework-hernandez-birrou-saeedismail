@@ -571,7 +571,7 @@ body:has(.hero__cover) {
     inset: 0 min(0px, calc((100% - 100vw) / 2));
     background:
       linear-gradient(rgb(15 15 15 / 78%), rgb(15 15 15 / 88%)),
-      url("../img/saumon.jpg") center 48% / cover no-repeat var(--color-primary);
+      var(--color-primary);
     content: "";
   }
 
