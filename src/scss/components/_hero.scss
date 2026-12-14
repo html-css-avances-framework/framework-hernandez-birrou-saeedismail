@@ -356,7 +356,7 @@ body:has(.hero__cover) {
     inset-inline-start: 100%;
     inline-size: min(14rem, max(0px, calc((100vw - 100%) / 2)));
     block-size: 16rem;
-    background: url("../img/fougere.png") left top / 18rem auto no-repeat;
+    background: url("../img/fougere.webp") left top / 18rem auto no-repeat;
     opacity: 0.22;
     pointer-events: none;
     content: "";
@@ -656,7 +656,7 @@ body:has(.hero__cover) {
     display: grid;
     aspect-ratio: 252 / 211;
     place-items: center;
-    background: url("../img/fougere.png") center / contain no-repeat;
+    background: url("../img/fougere.webp") center / contain no-repeat;
 
     img {
       inline-size: 100%;
@@ -754,7 +754,7 @@ body:has(.hero__cover) {
     inset-inline-end: 100%;
     inline-size: min(13rem, max(0px, calc((100vw - 100%) / 2)));
     block-size: 15rem;
-    background: url("../img/fougere.png") right top / 18rem auto no-repeat;
+    background: url("../img/fougere.webp") right top / 18rem auto no-repeat;
     opacity: 0.24;
     pointer-events: none;
     content: "";
@@ -837,7 +837,7 @@ body:has(.hero__cover) {
       position: absolute;
       inset: 9% -16% 0 auto;
       inline-size: 43%;
-      background: url("../img/alola.png") center / contain no-repeat;
+      background: url("../img/alola.webp") center / contain no-repeat;
       opacity: 0.09;
       pointer-events: none;
       content: "";
